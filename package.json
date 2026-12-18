@@ -1,0 +1,31 @@
+{
+  "name": "kai-orders-quickstart-ts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "60-second text-to-SQL quickstart with Kai and the hosted Orders Sample. No database setup.",
+  "license": "MIT",
+  "keywords": [
+    "kaizen",
+    "typescript",
+    "text-to-sql",
+    "orders",
+    "quickstart",
+    "natural-language-query"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --experimental-strip-types src/orders-sample.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@kaizen-ai-systems/sdk": "0.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "5.9.3"
+  }
+}
